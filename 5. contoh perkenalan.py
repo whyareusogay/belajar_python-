@@ -1,0 +1,7 @@
+print("selamat datang")
+nama = input("masukkan nama anda: ")
+umur = input("masukkan umur anda: ")
+hobby = input("masukkan hobby anda: ")
+print("halo " + nama)
+print("umur anda adalah: " + umur)
+print("hobby anda adalah: " + hobby)
